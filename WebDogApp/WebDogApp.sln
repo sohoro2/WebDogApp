@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37628.2
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebDogApp", "WebDogApp\WebDogApp.csproj", "{88059E63-8CA8-4FD3-8DA2-88FCAAC09481}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebDogApp.Infrastructure", "WebDogApp.Infrastructure\WebDogApp.Infrastructure.csproj", "{0AC36026-5219-413F-A96C-BD69D2B4BC89}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebDogApp.Core", "WebDogApp.Core\WebDogApp.Core.csproj", "{2225488A-E63E-4705-8712-9DFBC29158F7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{88059E63-8CA8-4FD3-8DA2-88FCAAC09481}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{88059E63-8CA8-4FD3-8DA2-88FCAAC09481}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{88059E63-8CA8-4FD3-8DA2-88FCAAC09481}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{88059E63-8CA8-4FD3-8DA2-88FCAAC09481}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0AC36026-5219-413F-A96C-BD69D2B4BC89}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0AC36026-5219-413F-A96C-BD69D2B4BC89}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0AC36026-5219-413F-A96C-BD69D2B4BC89}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0AC36026-5219-413F-A96C-BD69D2B4BC89}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2225488A-E63E-4705-8712-9DFBC29158F7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2225488A-E63E-4705-8712-9DFBC29158F7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2225488A-E63E-4705-8712-9DFBC29158F7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2225488A-E63E-4705-8712-9DFBC29158F7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {928656E4-5F81-48B0-AE6A-B4A402D8B5FF}
+	EndGlobalSection
+EndGlobal
