@@ -30,5 +30,6 @@ namespace WebDogApp.Core.Services
             return _context.Dogs
                 .Where(x => x.BreedId == breedId).ToList();
         }
+        
     }
 }
