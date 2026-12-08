@@ -41,12 +41,12 @@ namespace WebDogApp.Core.Services
             List<Dog> dogs = _context.Dogs.ToList();
             return dogs;
         }
-        public List<Dog> GetDogs(string searchStringBreed, string searchStringName)
+        public List<Dog> GetDogs(string searchStringBreed, string searchStringName,string searchStringAge)
         {
             List<Dog> dogs = _context.Dogs.ToList();
-            if (!string.IsNullOrEmpty(searchStringBreed) && !string.IsNullOrEmpty(searchStringName))
-                {
-                dogs = dogs.Where(d => d.Breed.Name.Contains(searchStringBreed) && d.Name.Contains(searchStringName)).ToList();
+            if (!string.IsNullOrEmpty(searchStringBreed) && !string.IsNullOrEmpty(searchStringName) && !string.IsNullOrEmpty(searchStringName))
+            {
+                dogs = dogs.Where(d => d.Breed.Name.Contains(searchStringBreed) && d.Name.Contains(searchStringName) && d.Age == int.Parse(searchStringAge)).ToList();
             }
             else if (!string.IsNullOrEmpty(searchStringBreed))
             {
@@ -55,8 +55,13 @@ namespace WebDogApp.Core.Services
             else if (!string.IsNullOrEmpty(searchStringName))
             {
                 dogs = dogs.Where(d => d.Breed.Name.Contains(searchStringName)).ToList();
+
             }
-            return dogs;
+            else if (!string.IsNullOrEmpty(searchStringAge))
+            {
+                dogs = dogs.Where(d => d.Age>=int.Parse(searchStringAge)).ToList();
+            }
+                return dogs;
         }
         public bool RemoveById(int dogId)
         {

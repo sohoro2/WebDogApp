@@ -15,6 +15,6 @@ namespace WebDogApp.Core.Contracts
         List<Dog> GetDogs();
         Dog GetDogById(int dogId);
         bool RemoveById(int dogId);
-        List<Dog> GetDogs(string searchStringBreed, string searchstringName);
+        List<Dog> GetDogs(string searchStringBreed, string searchstringName, string searchStringAge);
     }
 }
